@@ -1,0 +1,10 @@
+version = 1
+projectId = "proj_5fsrj6bqyfmptku10sqv"
+deploymentId = "dep_htd7nliwin22ia6oczafz"
+projectUrl = "https://portal.pxxl.pro"
+deploymentUrl = "https://pxxl.app/dashboard/projects/proj_5fsrj6bqyfmptku10sqv/deployments/dep_htd7nliwin22ia6oczafz"
+lastDeployedAt = "2026-12-27T01:46:00.291Z"
+
+[build]
+baseDirectory = "apps/web"
+nodeVersion = "22"
