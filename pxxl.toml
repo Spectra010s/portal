@@ -7,4 +7,3 @@ lastDeployedAt = "2026-12-27T01:46:00.291Z"
 
 [build]
 baseDirectory = "apps/web"
-nodeVersion = "22"
